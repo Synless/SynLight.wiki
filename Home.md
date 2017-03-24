@@ -45,7 +45,7 @@ Note : I had problem uploading sketches to the nodeMCU with some USB 2.0 ports a
 
 `gfxScreenshot.CopyFromScreen(0, 0, 0, 0, Screen);`
 
-_It should be noted that the .Net API provides a method to get the OS front screen but no further, running a game in fullscreen mode will results in a black screenshot and switched-off LEDs. Grabbing the GPU video buffer directly may be added in the future. Other contents run fine with very little video stuttering, with every type of vertical synchronization including G-Sync._
+_It should be noted that the .Net API provides a method to get the OS front screen but no further, running a game in fullscreen mode will results in a black screenshot and switched-off LEDs. Grabbing the GPU video buffer directly may be added in the future. Other contents run fine without video stuttering, with every type of vertical synchronization._
 
 - Creating a new Bitmap from the main screenshot, with a size matching the number of LEDs in X and Y.
 
