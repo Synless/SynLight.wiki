@@ -47,6 +47,7 @@ The whole hardware was meant to be powered by a single USB3.0 port, therefor the
 `gfxScreenshot.CopyFromScreen(0, 0, 0, 0, Screen);`
 
 _It should be noted that the .Net API provides a method to get the OS front screen but no further, running a game in fullscreen mode will results in a black screenshot and switched-off LEDs. Grabbing the GPU video buffer directly may be added in the future. Other contents run fine without video stuttering, with every type of vertical synchronization._
+
 _2019/10 - UPDATE : It seams to be working on the latest revision of Windows 10._
 
 
