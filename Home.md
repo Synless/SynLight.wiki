@@ -30,7 +30,7 @@ Arduino dependencies :
 - [WiFiManager](https://github.com/tzapu/WiFiManager)
 
 Note : I had problem uploading sketches to the nodeMCU with some USB 2.0 ports as well as having it to work properly. This has been solved by using USB 3.0.
-The whole hardware was meant to be powered by a single USB3.0 port, therefor the LEDs are dimmed on the Arduino side. Removed this software protection only if you are using a power supply or if the size of your setup is really small.
+The whole hardware was meant to be powered by a single USB3.0 port, therefor the LEDs are dimmed on the Arduino side. Remove this software protection only if you are using a power supply or if the size of your setup is really small.
 
 ***
 
