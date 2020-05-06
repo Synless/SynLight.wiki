@@ -6,7 +6,7 @@
 
 This program is written in **C#** using the MVVM architecture as part of my coding learning.
 
-On the computer side, it processes screenshots and sends data to a [NodeMCU](https://en.wikipedia.org/wiki/NodeMCU) microcontroller (ESP8266 based) via Wifi (UDP). The microcontroller then drive [individually addressable RGB LEDs](https://learn.adafruit.com/adafruit-neopixel-uberguide/overview) behind a screen, to match the color of the edges of the screenshot.
+On the computer side, it processes screenshots and sends data to a [NodeMCU](https://en.wikipedia.org/wiki/NodeMCU) microcontroller (ESP8266 based) via Wifi (UDP). The microcontroller then drive [individually addressable RGB LEDs](https://learn.adafruit.com/adafruit-neopixel-uberguide/overview) behind a screen, to match the color of the edges of the screenshot. A [level shifter](https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide/all) is highly advised to step up the 3.3V signal coming out of the microcontroller to a 5V signal for the LED strip. Not using one could lead to flickering colors or even the setup not working at all.
 
 For this project, I used a NodeMCU microcontroller for its embedded WiFi module, receiving data via UDP on my local network.
 After experimenting with the [Adafruit version](https://learn.adafruit.com/adalight-diy-ambient-tv-lighting/overview) of the [Philips Ambilight](https://en.wikipedia.org/wiki/Ambilight), I decided to write my own piece of code to add several features :
