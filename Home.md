@@ -23,7 +23,7 @@ After experimenting with the [Adafruit version](https://learn.adafruit.com/adali
 
 * Having some experience with WS2812B (Neopixel) and the Arduino environment is highly recommended.
 * To run the program you need the .net Framework 4.5 or higher.
-* To modify the code, Microsoft Visual Studio 2013 or higher.
+* To modify the code, Microsoft Visual Studio 2017 or higher.
 
 Arduino dependencies : 
 - [NeoPixelBus](https://github.com/Makuna/NeoPixelBus)
